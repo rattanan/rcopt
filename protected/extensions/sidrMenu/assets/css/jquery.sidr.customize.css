@@ -1,0 +1,58 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Feb 13, 2014, 2:16:32 PM
+    Author     : ppetp_000
+*/
+.sidr{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+/*    position:relative;
+    min-width:260px;
+    width:auto;
+    overflow-x:auto;*/
+}
+.sidr span{
+    color:white !important;
+}
+.sidr span:hover{
+    color: rgba(255,255,255,0.8) !important;
+}
+.sidr a{
+    color:white !important;
+}
+.sidr a:hover{
+    color:rgba(255,255,255,0.8) !important;
+    text-decoration:none;
+}
+.sidr ul{
+    background:none;
+}
+/*.sidr-wrapper{
+    width:auto;
+    height:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1031;
+    border-right:5px solid red;
+}*/
+/*General Class*/
+.drop-shadow{
+    -webkit-box-shadow: 3px 3px 5px 0px rgba(50, 50, 50, 0.75);
+    -moz-box-shadow:    3px 3px 5px 0px rgba(50, 50, 50, 0.75);
+    box-shadow:         3px 3px 5px 0px rgba(50, 50, 50, 0.75);
+}
+.border-outset{
+    border:1px solid #E8EBE8;
+    border-right:2px solid #cccccc;
+    border-bottom:2px solid #cccccc;
+}
+.border-inset{
+    border-left:2px solid #cccccc;
+    border-top:2px solid #cccccc;
+    border-bottom:1px solid #E8EBE8;
+    border-right:1px solid #E8EBE8;
+}

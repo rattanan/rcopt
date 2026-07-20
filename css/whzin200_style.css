@@ -1,0 +1,64 @@
+/* 
+    Document   : whzin200_style
+    Created on : Nov 4, 2013, 12:44:24 PM
+    Author     : Turbo
+    Description:
+        Purpose of the stylesheet follows.
+*/
+ #wrap {
+        width:auto;
+        margin: auto;
+    }
+    #left_col {
+        float:left;
+        width:auto;
+        margin-left:15px;
+   
+        
+    }
+    div#left_col label
+    {
+        /*font-weight: bold;*/
+        /*font-size: 1.2em;*/
+        float:left;
+        margin-left:10px;
+        text-align:left;
+    }
+    div#left_col input
+    {
+        float:left;
+        margin-left:20px;
+    }
+    div#right_col {
+        /*margin-top:20px;*/
+        float:right;
+        width:auto;
+        margin-left:0px;
+    }
+
+    div#right_col label
+    {
+        /*font-weight: bold;*/
+        /*font-size: 1.2em;*/
+        float:left;
+        margin-left:20px;
+        text-align:left;
+    }
+    div#right_col input
+    {
+        float:right;
+        margin-left:20px;
+    }
+    
+    /*common*/
+    .head1{
+        font-size:30px;
+        font-weight: bold;
+        margin:20px 0 20px 0;
+    }
+    .status{
+        font-size:15px;
+        margin:0 0 0 5%;
+        color:darkgrey;
+    }
+

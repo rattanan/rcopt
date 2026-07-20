@@ -1,0 +1,32 @@
+# Yii runtime/cache
+protected/runtime/*
+!protected/runtime/.gitkeep
+
+assets/*
+!assets/.gitkeep
+
+# Logs
+*.log
+
+# Secrets
+protected/config/main.php
+protected/config/database.php
+.env
+.env.*
+
+# Database backups
+*.sql
+*.sql.gz
+*.dump
+*.gz
+
+# Uploaded content — เก็บแยกจาก Git
+uploads/
+upload/
+images/uploads/
+protected/uploads/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

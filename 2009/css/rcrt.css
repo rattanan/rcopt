@@ -1,0 +1,163 @@
+/* CSS BANGKOK A CARD*/
+td {
+    font-size: 12px; 
+	font-family: Tahoma;
+	color: #666666;
+	}
+form { margin:0; }
+input, select { font-family:tahoma; }
+
+.text-tahoma { font-family: Tahoma; }
+.font11 { font-size:12px; }
+.top_link {
+	text-decoration: none;
+	color:#666666;
+	font: 10px Tahoma;;
+}
+.top_link:link {
+	text-decoration: none;
+	color:#666666;
+	font-family: Tahoma;
+	font-size: 11px;
+}
+.top_link:visited {
+	text-decoration: none;
+	color:#999999;
+	font-family: Tahoma;
+	font-size: 11px;
+}
+.top_link:hover {
+	text-decoration: underline;
+	color:#FF9900;
+	font-family: Tahoma;
+	font-size: 11px;
+}
+.pic_link:link {
+	text-decoration: none;
+	font-weight: bold;
+	background-color: #FFCC00;
+	font-family: Tahoma;
+	font-size: 12px;
+}
+.pic_link:visited {
+	text-decoration: none;
+	font-weight: bold;
+	background-color: #FFCC00;
+	font-family: Tahoma;
+	font-size: 12px;
+}
+.pic_link:hover {
+	background-color: #FFCC00;
+	font-family: Tahoma;
+	font-size: 12px;
+}
+			.gallery_link {
+	text-decoration: none;
+	color:#666666;
+	font: 12px Tahoma;
+	background-color: #ededed;
+}
+			.gallery_link:link {
+	text-decoration: none;
+	color:#666666;
+	font: 12px Tahoma;
+	background-color: #ededed;
+	cursor:pointer;
+}
+			.send {
+	text-decoration: none;
+	color:#666666;
+	font: 12px Tahoma;
+	background-color: #ededed;
+	cursor:pointer;
+	border: 1px solid #CCCCCC;
+}
+
+
+			.gallery_link:visited {
+	text-decoration: none;
+	color:#666666;
+	font: 12px Tahoma;
+	background-color: #ededed;
+	cursor:pointer;
+}
+			.gallery_link:hover {
+	text-decoration: none;
+	color:#003333;
+	font: 12px Tahoma;
+	background-color: #ffb400;
+	cursor:pointer;
+}
+			.gallery2_link {
+	text-decoration: none;
+}
+			.gallery2_link:link {
+	text-decoration: none;
+}
+			.gallery2_link:visited {
+	text-decoration: none;
+}
+			.gallery2_link:hover {
+	text-decoration: none;
+	background-color: #ededed;
+}
+.border {
+	font-family: Tahoma;
+	font-size: 12px;
+	color: #666666;
+	border: 1px solid #CCCCCC;
+	height: 15px;
+}
+.border2 {
+	font-family: Tahoma;
+	font-size: 12px;
+	color: #666666;
+	height: 10px;
+	border: 1px solid #FFFFFF;
+}
+.border_pic {
+	font-family: Tahoma;
+	font-size: 12px;
+	color: #666666;
+	border: 1px solid #E2E2E2;
+}
+
+.border_contact01 {
+	font-family: Tahoma;
+	font-size: 12px;
+	color: #333333;
+	background-color: #FFEAEA;
+	height: 15px;
+	border: 1px solid #999999;
+}
+.border_contact02 {
+	font-family: Tahoma;
+	font-size: 12px;
+	color: #333333;
+	background-color: #FFEAEA;
+	border: 1px solid #FF7171;
+}
+.border_contact03{
+	font-family: Tahoma;
+	font-size: 12px;
+	color: #333333;
+	height: 15px;
+	border: 1px solid #D7D7D7;
+}
+.border_contact04 {
+	font-family: Tahoma;
+	font-size: 12px;
+	color: #333333;
+	background-color: #FFEAEA;
+	height: 20px;
+	width: 200px;
+	border: 1px solid #FF7171;
+}
+.border_contact05 {
+	font-family: Tahoma;
+	font-size: 12px;
+	color: #333333;
+	background-color: #FFEAEA;
+	height: 20px;
+	border: 1px solid #FF7171;
+}

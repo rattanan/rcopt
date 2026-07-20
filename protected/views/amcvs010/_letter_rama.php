@@ -1,0 +1,125 @@
+<?php
+$attach_inden = '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;';
+$p_inden = '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;';
+?>
+<page style="font-family:thsarabun; font-size: 20px; line-height: 150%;"  backleft="20mm" backright="15mm">
+    <div style="text-align: center">
+        <img src="images/mu-logo.gif" style="width: 100px;">
+    </div>
+    <br>
+    <table style="width: 100%">
+        <tr style="width: 100%">
+            <td style="width: 60%; vertical-align: top">
+                ที่
+<?php
+echo $model->year . str_pad($model->id, 4, "0", STR_PAD_LEFT);
+?>
+            </td>
+            <td  style="width: 40%; vertical-align: top; text-align: right;">
+                ภาควิชาจักษุวิทยา<br>
+                คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี<br>
+                270 ถนนพระราม 6 แขวงทุ่งพญาไท<br>
+                เขตราชเทวี กรุงเทพฯ<br>
+                โทร 02-2012729 โทรสาร 02-2011516
+
+            </td>
+        </tr>
+    </table>
+    <br>
+
+
+    <div style="text-align: center">
+<?php
+$dateTH = new Thaidate();
+echo $dateTH->setDateFormat(date('Y-m-d'), '3');
+?>
+    </div>
+    <p>
+
+        เรื่อง แจ้งผลการยื่นแบบแสดงความจำนงเพื่อรับการคัดเลือกเป็นแพทย์ประจำบ้าน สาขาจักษุวิทยา<br>
+        เรียน <?php
+        if ($model->tite == 'นาย') {
+            $title = 'นายแพทย์';
+        } else {
+            $title = 'แพทย์หญิง';
+        }
+        echo $title . ' ' . $model->frnm . ' ' . $model->lsnm;
+        ?><br>
+    </p>
+<?php echo $attach_inden; ?>ภาควิชาจักษุวิทยา  คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี  ขอขอบคุณท่านที่ให้ความสนใจและยื่น
+แบบแสดงความจำนงเพื่อเข้ารับการคัดเลือกเป็นแพทย์ประจำบ้าน
+    สาขาจักษุวิทยา ประจำปีการศึกษา 2558 ผ่านระบบออนไลน์ ของราชวิทยาลัยจักษุแพทย์แห่งประเทศไทย
+    ทั้งนี้สถาบันขอแจ้งกำหนดการสอบสัมภาษณ์ ในวันพฤหัสบดีที่   2  ตุลาคม  2557   ให้ท่านทราบดังนี้
+    <table style="width: 80%">
+        <tr>
+            <td  style="width: 170px; vertical-align: top;">
+                <?php echo $p_inden; ?>1.	เวลา  12.00 น.
+            </td>
+            <td style="width: 99%">
+                รายงานตัว ณ ห้องธุรการ ภาควิชาจักษุวิทยา อาคาร 1 ชั้น 5
+
+            </td>
+        </tr>
+        <tr>
+            <td  style="width: 170px; vertical-align: top;">
+                <?php echo $p_inden; ?>2.	เวลา  12.30 น.
+            </td>
+            <td>
+                ผู้สมัครมาพร้อมกัน ณ ห้องสมุด บรรยายรัตนิน ภาควิชาจักษุวิทยา
+            </td>
+        </tr>
+        <tr>
+            <td  style="width: 170px; vertical-align: top;">
+                <?php echo $p_inden; ?>3.	เวลา  13.00 น.
+            </td>
+            <td>
+                เริ่มสัมภาษณ์  (ใช้เวลาสัมภาษณ์ 10 นาที/คน โดยประมาณ) <br>
+                ลำดับการสอบสัมภาษณ์ใช้วิธีจับฉลาก  หากผู้สมัครท่านใดที่มาจากต่างจังหวัด<br>
+                และต้องเดินทางกลับเร็ว กรุณาแจ้งก่อนการจับฉลาก
+
+            </td>
+        </tr>
+        </table>
+        <table style="width: 80%">
+        <tr>
+            <td  style="width: 60px; vertical-align: top;">
+                <?php echo $p_inden; ?>4.
+            </td>
+            <td>
+                หากมีการเปลี่ยนแปลงหรือข้อสงสัยประการใด ท่านสามารถสอบถามข้อมูลเพิ่มเติมได้ที่ คุณศิริลักษณ์ เบอร์โทรศัพท์ 02-201-2729 ในวันและเวลาราชการ
+            </td>
+        </tr>
+    </table>
+
+    <p><?php echo $attach_inden; ?>จึงเรียนมาเพื่อทราบ</p>
+    <table style="text-align: right; width: 100%;">
+        <tr>
+            <td style="text-align: right; width: 40%;">
+
+            </td>
+            <td style="text-align: right; width: 60%;">
+                <p style='text-align: center;'>
+                    <img src="images/mu-sign.png" style="width: 100px;"><br>
+                    (รองศาสตราจารย์ นายแพทย์รุ่งโรจน์ เลิศวิยาสกุล)<br>
+                    หัวหน้าภาควิชาจักษุวิทยา <br>
+                    คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี
+                </p>
+            </td>
+        </tr>
+
+    </table>
+    <page_footer style="text-align: left">
+        <hr style="border:0.5px; color: silver">
+        <table style="width: 100%;text-align: left">
+            <tr style="width: 100%;">
+                <td style="width: 80%;font-size: 12px;color:#4d4d4d">
+                    Copyright © 2014 <b>The Royal College of Ophthalmologists of Thailand</b>
+                </td>
+                <td style="width: 20%;text-align: right">
+
+                </td>
+            </tr>
+        </table>
+    </page_footer>
+</page>
+

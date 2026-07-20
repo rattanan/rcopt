@@ -1,0 +1,22 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Feb 15, 2014, 4:38:09 PM
+    Author     : ppetp_000
+*/
+.treeview .hitarea{
+    background:url(../treeview-white.gif) -64px -25px no-repeat;
+    
+}
+.treeview li { background: url(../treeview-white-line.gif) 0 0 no-repeat; }
+.treeview li.collapsable, .treeview li.expandable { background-position: 0 -176px; }
+
+.treeview .expandable-hitarea { background-position: -80px -3px; }
+.treeview li.lastCollapsable, .treeview li.lastExpandable { 
+    background-image: url(../treeview-white.gif); 
+}
+.treeview li.lastCollapsable { background-position: 0 -111px }
+.treeview li.lastExpandable { background-position: -32px -67px }

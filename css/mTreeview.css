@@ -1,0 +1,11 @@
+/* 
+    Document   : mTreeview
+    Created on : 5 ม.ค. 2557, 20:11:20
+    Author     : Turbo
+    Description:
+        Purpose of the stylesheet follows.
+*/
+
+ul.treeview li span{
+    color : #0088cc;
+}
